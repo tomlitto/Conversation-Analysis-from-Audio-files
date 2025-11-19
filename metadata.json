@@ -1,0 +1,7 @@
+{
+  "name": "Conversation Analysis from audio files",
+  "description": "Upload or record meeting audio to get instant transcripts, sentiment analysis, and personalized coaching feedback using Gemini Flash 2.5.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
